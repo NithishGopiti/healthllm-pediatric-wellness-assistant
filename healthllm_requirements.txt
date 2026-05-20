@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+transformers
+torch
+sentence-transformers
+sqlalchemy
+pymysql
+redis
+python-dotenv
+langchain
+pandas
+numpy
+faker
+loguru
+scikit-learn
+httpx
+apscheduler
